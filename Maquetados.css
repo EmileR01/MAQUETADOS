@@ -1,0 +1,35 @@
+body {
+    background-color: lightblue;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1,
+h2 {
+    color: white;
+}
+
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+
+li {
+    margin: 10px;
+}
+
+
+a {
+    display: block;
+    width: 150px;
+    height: 80px;
+    margin: 0 auto;
+    background-color: cornflowerblue;
+    color: white;
+    text-decoration: none;
+    line-height: 80px;
+    border-radius: 10px;
+    font-weight: bold;
+}
